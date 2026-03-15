@@ -1,0 +1,12 @@
+require("dotenv").config();
+const express=require("express");const mongoose=require("mongoose");const cors=require("cors");const helmet=require("helmet");const morgan=require("morgan");
+const errorHandler=require("./middleware/errorHandler");
+const app=express();
+app.use(helmet());app.use(cors({origin:process.env.FRONTEND_URL,credentials:true}));app.use(morgan("dev"));app.use(express.json({limit:"10kb"}));
+app.use("/api/auth",require("./routes/auth"));
+app.use("/api/events",require("./routes/events"));
+app.use("/api/registrations",require("./routes/registrations"));
+app.get("/api/health",(_,res)=>res.json({status:"ok"}));
+app.use(errorHandler);
+const PORT=process.env.PORT||5002;
+mongoose.connect(process.env.MONGODB_URI).then(()=>{console.log("✅ MongoDB connected");app.listen(PORT,()=>console.log(`🚀 Server on http://localhost:${PORT}`));}).catch(e=>{console.error(e.message);process.exit(1);});

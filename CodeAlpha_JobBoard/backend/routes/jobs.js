@@ -1,0 +1,11 @@
+const router=require("express").Router();
+const{protect,optionalAuth}=require("../middleware/auth");
+const{getJobs,getJob,createJob,updateJob,deleteJob,getMyJobs}=require("../controllers/jobController");
+router.get("/",optionalAuth,getJobs);
+router.get("/my",protect,getMyJobs);
+router.get("/:id",optionalAuth,getJob);
+router.use(protect);
+router.post("/",createJob);
+router.patch("/:id",updateJob);
+router.delete("/:id",deleteJob);
+module.exports=router;

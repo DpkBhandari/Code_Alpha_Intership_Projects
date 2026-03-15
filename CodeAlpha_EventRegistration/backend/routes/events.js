@@ -1,0 +1,10 @@
+const router=require("express").Router();
+const{protect,optionalAuth}=require("../middleware/auth");
+const{getEvents,getEvent,createEvent,updateEvent,deleteEvent}=require("../controllers/eventController");
+router.get("/",optionalAuth,getEvents);
+router.get("/:id",optionalAuth,getEvent);
+router.use(protect);
+router.post("/",createEvent);
+router.patch("/:id",updateEvent);
+router.delete("/:id",deleteEvent);
+module.exports=router;
