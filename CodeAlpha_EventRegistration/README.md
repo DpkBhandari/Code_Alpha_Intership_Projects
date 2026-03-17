@@ -24,7 +24,7 @@
 |----------|------|
 | 📂 GitHub Repository | [DpkBhandari / Code_Alpha_Intership_Projects](https://github.com/DpkBhandari/Code_Alpha_Intership_Projects/tree/main/CodeAlpha_EventRegistration) |
 | 👤 LinkedIn Profile | [Deepak Bhandari](https://www.linkedin.com/in/deepak-bhandari-500467355/) |
-| 📢 LinkedIn Project Post | <!-- PASTE YOUR LINKEDIN POST LINK HERE --> |
+| 📢 LinkedIn Project Post |[Visit Linkedin](https://www.linkedin.com/posts/deepak-bhandari-500467355_codealpha-internship-backenddevelopment-ugcPost-7439596413367435264-XXsH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFiF2BAB7Y_L34zxPGx0u4E07YFoZSF3Ab8)|
 
 ---
 
